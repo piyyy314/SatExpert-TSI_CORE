@@ -1,5 +1,3 @@
-<div align="center">
-
 # ◈ SATEXPERT // TSI CORE
 
 **SATCOM ENGINEERING · SIGNAL INTELLIGENCE RESEARCH · PQC EXPERIMENTS**
@@ -15,7 +13,6 @@
 
 **Assurance boundary:** CI verifies typechecking and the production build only. No zero-vulnerability guarantee, FIPS 140-3 validation, FedRAMP authorization, or certified military-grade capability is claimed by these badges.
 
-</div>
 
 
 ## 📑 Table of Contents
