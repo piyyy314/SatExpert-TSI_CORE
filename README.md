@@ -1,39 +1,22 @@
-# 🛰️ SatExpert Tactical SatCom Intelligence (TSI) v6
-
 <div align="center">
 
-```
-   ███████╗ █████╗ ████████╗███████╗██╗  ██╗██████╗ ███████╗██████╗ ████████╗
-   ██╔════╝██╔══██╗╚══██╔══╝██╔════╝╚██╗██╔╝██╔══██╗██╔════╝██╔══██╗╚██╔══╝
-   ███████╗███████║   ██║   █████╗   ╚███╔╝ ██████╔╝█████╗  ██████╔╝   ██║   
-   ╚════██║██╔══██║   ██║   ██╔══╝   ██╔██╗ ██╔═══╝ ██╔══╝  ██╔══██╗   ██║   
-   ███████║██║  ██║   ██║   ███████╗██╔╝ ██╗██║     ███████╗██║  ██║   ██║   
-   ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝     ╚══════╝╚═╝  ╚═╝   ╚═╝   
-```
+# ◈ SATEXPERT // TSI CORE
 
-### **TACTICAL SATCOM INTELLIGENCE & ELECTRONIC WARFARE OPERATIONAL SUITE**
-*Autonomous Satellite Defense, Quantum Key Distribution, AI-Driven Counter-Reconnaissance, and 84 Specialized Enterprise Modules*
+**SATCOM ENGINEERING · SIGNAL INTELLIGENCE RESEARCH · PQC EXPERIMENTS**
 
----
+[![CI](https://github.com/piyyy314/SatExpert-TSI_CORE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/piyyy314/SatExpert-TSI_CORE/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a.svg?style=for-the-badge)](LICENSE)
+[![Node.js 22](https://img.shields.io/badge/Node.js-22-339933.svg?style=for-the-badge&logo=nodedotjs)](https://nodejs.org/)
+[![React 19](https://img.shields.io/badge/React-19-61dafb.svg?style=for-the-badge&logo=react)](https://react.dev/)
+[![TypeScript 5.8](https://img.shields.io/badge/TypeScript-5.8-3178c6.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Vite 6](https://img.shields.io/badge/Vite-6-646cff.svg?style=for-the-badge&logo=vite)](https://vite.dev/)
 
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg?style=for-the-badge&logo=github-actions)](https://github.com/piyyy314/satexpert-tsi/actions)
-[![Vulnerabilities](https://img.shields.io/badge/vulnerabilities-0_detected-brightgreen.svg?style=for-the-badge&logo=snyk)](https://github.com/piyyy314/satexpert-tsi)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7.0-blue.svg?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19.2.3-61DAFB.svg?style=for-the-badge&logo=react)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-6.4.4-646CFF.svg?style=for-the-badge&logo=vite)](https://vitejs.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22.12.0-green.svg?style=for-the-badge&logo=node.js)](https://nodejs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-v4.0-38B2AC.svg?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
-[![NIST Post-Quantum](https://img.shields.io/badge/NIST_PQC-Kyber--1024%20%7C%20Dilithium--5-blueviolet.svg?style=for-the-badge&logo=shield)](https://csrc.nist.gov/projects/post-quantum-cryptography)
-[![FIPS 140-3](https://img.shields.io/badge/FIPS_140--3-Level_4_Cryptographic_Module-success.svg?style=for-the-badge&logo=security)](https://csrc.nist.gov/publications/detail/fips/140/3/final)
-[![FedRAMP High](https://img.shields.io/badge/FedRAMP-High_Authorization-informational.svg?style=for-the-badge&logo=cloud)](https://www.fedramp.gov/)
-[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-Space_Defense_Matrix-orange.svg?style=for-the-badge&logo=target)](https://attack.mitre.org/)
-[![PyPI - Version](https://img.shields.io/badge/PyPI-v6.0.0--stable-blue.svg?style=for-the-badge&logo=pypi)](https://pypi.org/project/satexpert-tsi/)
-[![License](https://img.shields.io/badge/License-MIT-orange.svg?style=for-the-badge)](./LICENSE)
-[![Security Grade](https://img.shields.io/badge/Security-Hardened%20A%2B-success.svg?style=for-the-badge&logo=security)](./SECURITY.md)
+*A SATCOM and security-engineering workspace for signal analysis concepts, operational telemetry interfaces, and post-quantum cryptography experiments.*
+
+**Assurance boundary:** CI verifies typechecking and the production build only. No zero-vulnerability guarantee, FIPS 140-3 validation, FedRAMP authorization, or certified military-grade capability is claimed by these badges.
 
 </div>
 
----
 
 ## 📑 Table of Contents
 
